@@ -344,7 +344,7 @@
     <div class="hero-stats">
       <div class="stat"><div class="num"><span class="count" data-target="3.68" data-decimals="2">0</span><span style="font-size:.55em;color:var(--hero-ink-2)"> / 4.00</span></div><div class="lbl">Bachelor's GPA — Informatics, ITATS</div></div>
       <div class="stat"><div class="num"><span class="count" data-target="0.9364" data-decimals="4">0</span></div><div class="lbl">Average RAGAS score of thesis RAG chatbot</div></div>
-      <div class="stat"><div class="num"><span class="count" data-target="5" data-decimals="0">0</span> projects</div><div class="lbl">Portfolio projects — click any card below for details</div></div>
+      <div class="stat"><div class="num"><span class="count" data-target="6" data-decimals="0">0</span> projects</div><div class="lbl">Portfolio projects — click any card below for details</div></div>
       <div class="stat"><div class="num"><span class="count" data-target="97.2" data-decimals="1">0</span><span style="font-size:.55em;color:var(--hero-ink-2)"> / 100</span></div><div class="lbl">MSIB Batch 7 final score — rated “Exceptional” · 2× MSIB completed</div></div>
     </div>
   </div>
@@ -401,14 +401,35 @@
       </select>
     </div>
     <div class="filters" role="group" aria-label="Filter projects">
-      <button class="chip-btn" type="button" data-filter="all" aria-pressed="true">All (<span data-count="all">5</span>)</button>
-      <button class="chip-btn" type="button" data-filter="ai" aria-pressed="false">AI / LLM (<span data-count="ai">4</span>)</button>
-      <button class="chip-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; ML (<span data-count="data">4</span>)</button>
+      <button class="chip-btn" type="button" data-filter="all" aria-pressed="true">All (<span data-count="all">6</span>)</button>
+      <button class="chip-btn" type="button" data-filter="ai" aria-pressed="false">AI / LLM (<span data-count="ai">5</span>)</button>
+      <button class="chip-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; ML (<span data-count="data">5</span>)</button>
       <button class="chip-btn" type="button" data-filter="qa" aria-pressed="false">QA (<span data-count="qa">1</span>)</button>
     </div>
     <p class="result-meta" id="resultMeta" role="status"></p>
 
     <div class="proj-grid" id="projGrid">
+
+      <!-- Fraud Detection Platform -->
+      <article class="proj wide" data-cats="ai data">
+        <div class="proj-top"><span class="proj-cat">Machine Learning · MLOps</span><span class="proj-year">2026</span></div>
+        <h3>Fraud Detection Platform — E-Wallet Transaction Risk Scoring</h3>
+        <p>End-to-end fraud-scoring platform built over 538,757 synthetic Indonesian e-wallet transactions (1,223 labeled fraud, 0.23%) across four fraud patterns — account takeover, velocity abuse, mule accounts, and amount anomalies. 17 leakage-safe behavioral features (velocity windows, beneficiary novelty, per-user amount baselines). Under time-based validation, gradient boosting reached PR-AUC 0.905 and 93.9% recall at a cost-optimal threshold (missed fraud weighted 40x a false alarm) — 8x lower operational cost than an unsupervised Isolation Forest baseline. Served via a FastAPI /score endpoint with SHAP explanations and unit tests, including an anti-leakage check. Milestones 1–2 live; streaming scoring, drift monitoring, and delayed-label retraining in progress.</p>
+        <ul>
+          <li><strong>Dataset:</strong> 538,757 synthetic Indonesian e-wallet transactions, 1,223 labeled fraud (0.23%), four fraud patterns</li>
+          <li><strong>Features:</strong> 17 leakage-safe behavioral features — velocity windows, beneficiary novelty, per-user amount baselines</li>
+          <li><strong>Serving:</strong> FastAPI <span class="mono">/score</span> endpoint with SHAP explanations and unit tests, including an anti-leakage check</li>
+        </ul>
+        <div class="ragas">
+          <h4>Model Evaluation — Time-Based Validation</h4>
+          <p class="note">Gradient boosting · missed fraud weighted 40x a false alarm</p>
+          <div class="metric"><span class="name">PR-AUC</span><span class="bar"><i data-w="90.5"></i></span><span class="val">0.905</span></div>
+          <div class="metric"><span class="name">ROC-AUC</span><span class="bar"><i data-w="96.8"></i></span><span class="val">0.968</span></div>
+          <div class="metric"><span class="name">Recall (cost-optimal)</span><span class="bar"><i data-w="93.9"></i></span><span class="val">93.9%</span></div>
+        </div>
+        <div class="tags"><span class="tag">Machine Learning</span><span class="tag">MLOps</span><span class="tag">FastAPI</span></div>
+        <a class="proj-link" href="https://github.com/kevinrevaldi/fraud-detection-platform" target="_blank" rel="noopener">View on GitHub</a>
+      </article>
 
       <!-- Thesis RAG -->
       <article class="proj wide" data-cats="ai data">
@@ -632,6 +653,12 @@
      Search, filters, counts, sorting & detail pop-up update automatically.
      ============================================================ */
   var PROJECTS = [
+    { id:"fraud-detection", title:"Fraud Detection Platform — E-Wallet Transaction Risk Scoring", category:"Machine Learning · MLOps", cats:["ai","data"], year:2026, featured:true,
+      summary:"End-to-end fraud-scoring platform built over 538,757 synthetic Indonesian e-wallet transactions (1,223 labeled fraud, 0.23%) across four fraud patterns — account takeover, velocity abuse, mule accounts, and amount anomalies. 17 leakage-safe behavioral features (velocity windows, beneficiary novelty, per-user amount baselines). Under time-based validation, gradient boosting reached PR-AUC 0.905 and 93.9% recall at a cost-optimal threshold (missed fraud weighted 40x a false alarm) — 8x lower operational cost than an unsupervised Isolation Forest baseline. Served via a FastAPI /score endpoint with SHAP explanations and unit tests, including an anti-leakage check. Milestones 1–2 live; streaming scoring, drift monitoring, and delayed-label retraining in progress.",
+      bullets:["Dataset: 538,757 synthetic Indonesian e-wallet transactions, 1,223 labeled fraud (0.23%), across four fraud patterns — account takeover, velocity abuse, mule accounts, and amount anomalies","Features: 17 leakage-safe behavioral features (velocity windows, beneficiary novelty, per-user amount baselines)","Model: gradient boosting under time-based validation — PR-AUC 0.905, ROC-AUC 0.968, 93.9% recall at a cost-optimal threshold (missed fraud weighted 40x a false alarm), 8x lower operational cost than an unsupervised Isolation Forest baseline","Serving: FastAPI /score endpoint with SHAP explanations and unit tests, including an anti-leakage check","Status: Milestones 1–2 live; streaming scoring, drift monitoring, and delayed-label retraining in progress"],
+      tags:["Machine Learning","MLOps","FastAPI"], link:"https://github.com/kevinrevaldi/fraud-detection-platform", linkLabel:"View on GitHub",
+      metricsTitle:"Model Evaluation — Time-Based Validation", metricsNote:"Gradient boosting · missed fraud weighted 40x a false alarm",
+      metrics:[["PR-AUC",90.5,"0.905"],["ROC-AUC",96.8,"0.968"],["Recall (cost-optimal)",93.9,"93.9%"]] },
     { id:"thesis-rag", title:"RAG Chatbot for University Admissions (PPMB ITATS)", category:"Undergraduate Thesis · RAG / LLM", cats:["ai","data"], year:2026, featured:true,
       summary:"A question-answering chatbot for prospective students that retrieves answers exclusively from official admissions SOP documents — designed so every answer is grounded in source text rather than model guesswork. Built the full pipeline: chunking, embedding, vector search, LLM generation, and a FastAPI backend.",
       bullets:["Stack: Python, LangChain, ChromaDB, FastAPI, Tailwind CSS; embeddings with gemini-embedding-001","Model comparison: Gemini (gemini-2.5-flash) vs Groq (llama-3.3-70b-versatile)","Evaluation: RAGAS over 25 questions, supervised by Muchamad Kurniawan, S.Kom., M.Kom."],
@@ -674,9 +701,11 @@
     });
   }
   function ragasHTML(p){
-    if(!p.ragas) return '';
-    var rows=p.ragas.map(function(r){ return '<div class="metric"><span class="name">'+esc(r[0])+'</span><span class="bar"><i data-w="'+r[1]+'"></i></span><span class="val">'+esc(r[2])+'</span></div>'; }).join('');
-    return '<div class="ragas"><h4>RAGAS Evaluation Results</h4><p class="note">25 admissions questions · best configuration</p>'+rows+'</div>';
+    var data=p.ragas||p.metrics; if(!data) return '';
+    var rows=data.map(function(r){ return '<div class="metric"><span class="name">'+esc(r[0])+'</span><span class="bar"><i data-w="'+r[1]+'"></i></span><span class="val">'+esc(r[2])+'</span></div>'; }).join('');
+    var title=p.metricsTitle||'RAGAS Evaluation Results';
+    var note=p.metricsNote||'25 admissions questions · best configuration';
+    return '<div class="ragas"><h4>'+esc(title)+'</h4><p class="note">'+esc(note)+'</p>'+rows+'</div>';
   }
   function render(){
     var list=allProjects().filter(function(p){
