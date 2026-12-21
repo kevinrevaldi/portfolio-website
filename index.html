@@ -344,7 +344,7 @@
     <div class="hero-stats">
       <div class="stat"><div class="num"><span class="count" data-target="3.68" data-decimals="2">0</span><span style="font-size:.55em;color:var(--hero-ink-2)"> / 4.00</span></div><div class="lbl">Bachelor's GPA — Informatics, ITATS</div></div>
       <div class="stat"><div class="num"><span class="count" data-target="0.9364" data-decimals="4">0</span></div><div class="lbl">Average RAGAS score of thesis RAG chatbot</div></div>
-      <div class="stat"><div class="num"><span class="count" data-target="7" data-decimals="0">0</span> projects</div><div class="lbl">Portfolio projects — click any card below for details</div></div>
+      <div class="stat"><div class="num"><span class="count" data-target="9" data-decimals="0">0</span> projects</div><div class="lbl">Portfolio projects — click any card below for details</div></div>
       <div class="stat"><div class="num"><span class="count" data-target="97.2" data-decimals="1">0</span><span style="font-size:.55em;color:var(--hero-ink-2)"> / 100</span></div><div class="lbl">MSIB Batch 7 final score — rated “Exceptional” · 2× MSIB completed</div></div>
     </div>
   </div>
@@ -401,9 +401,9 @@
       </select>
     </div>
     <div class="filters" role="group" aria-label="Filter projects">
-      <button class="chip-btn" type="button" data-filter="all" aria-pressed="true">All (<span data-count="all">7</span>)</button>
+      <button class="chip-btn" type="button" data-filter="all" aria-pressed="true">All (<span data-count="all">9</span>)</button>
       <button class="chip-btn" type="button" data-filter="ai" aria-pressed="false">AI / LLM (<span data-count="ai">5</span>)</button>
-      <button class="chip-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; ML (<span data-count="data">6</span>)</button>
+      <button class="chip-btn" type="button" data-filter="data" aria-pressed="false">Data &amp; ML (<span data-count="data">8</span>)</button>
       <button class="chip-btn" type="button" data-filter="qa" aria-pressed="false">QA (<span data-count="qa">1</span>)</button>
     </div>
     <p class="result-meta" id="resultMeta" role="status"></p>
@@ -422,6 +422,34 @@
         </ul>
         <div class="tags"><span class="tag">SQL</span><span class="tag">Data Analysis</span><span class="tag">Funnel Analysis</span><span class="tag">A/B Testing</span><span class="tag">Cohort Analysis</span></div>
         <a class="proj-link" href="https://github.com/kevinrevaldi/maven-fuzzy-factory-analytics" target="_blank" rel="noopener">View on GitHub</a>
+      </article>
+
+      <!-- CRM Sales Pipeline Analytics -->
+      <article class="proj wide" data-cats="data">
+        <div class="proj-top"><span class="proj-cat">Data Analysis · SQL</span><span class="proj-year">2026</span></div>
+        <h3>CRM Sales Pipeline Analytics</h3>
+        <p>SQL analysis of 8,800 B2B sales opportunities: 63.2% closed-deal win rate, 51.8-day won cycle, agent/product/sector rankings, and a $3.13M weighted open-pipeline forecast. Top agent generates 2.4× the runner-up's revenue; the GTX Pro line carries 61% of revenue.</p>
+        <ul>
+          <li><strong>Metrics:</strong> 8,800 opportunities · 63.2% win rate · $3.13M forecast</li>
+          <li><strong>Sales cycle:</strong> 51.8-day won cycle</li>
+          <li><strong>Insight:</strong> Top agent generates 2.4× the runner-up's revenue; GTX Pro carries 61% of revenue</li>
+        </ul>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Data Analysis</span><span class="tag">Sales Pipeline</span><span class="tag">Forecasting</span></div>
+        <a class="proj-link" href="https://github.com/kevinrevaldi/crm-sales-pipeline-analytics" target="_blank" rel="noopener">View on GitHub</a>
+      </article>
+
+      <!-- Coffee Shop Sales -->
+      <article class="proj wide" data-cats="data">
+        <div class="proj-top"><span class="proj-cat">Data Analysis · SQL</span><span class="proj-year">2026</span></div>
+        <h3>Coffee Shop Sales — Operations Dashboard</h3>
+        <p>Operations analytics on 149,116 transactions across 3 NYC stores: 46% of revenue concentrates in the 07:00–10:00 window (10:00 peak at every store) and monthly revenue grew 104% in six months. Hour-based staffing, bundling and menu recommendations.</p>
+        <ul>
+          <li><strong>Metrics:</strong> 149,116 transactions · $698,812 revenue · +104% growth</li>
+          <li><strong>Peak window:</strong> 46% of revenue in 07:00–10:00, with a 10:00 peak at every store</li>
+          <li><strong>Recommendations:</strong> Hour-based staffing, bundling and menu recommendations</li>
+        </ul>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Data Analysis</span><span class="tag">Operations Analytics</span><span class="tag">Dashboard</span></div>
+        <a class="proj-link" href="https://github.com/kevinrevaldi/coffee-shop-sales-analytics" target="_blank" rel="noopener">View on GitHub</a>
       </article>
 
       <!-- Fraud Detection Platform -->
@@ -671,6 +699,14 @@
       summary:"SQL analysis of 472,871 website sessions and 32,313 orders: 7-step conversion funnel (6.83% session-to-order), channel performance by UTM/device, product margin & refund analysis, repeat-purchase cohorts. Key finding: new landing page lifts conversion 49.9% (4.39% vs 2.93%, p<0.001, ≈558 incremental orders). Interactive dashboard with five data-backed recommendations.",
       bullets:["Dataset: 472,871 sessions · 32,313 orders","Funnel: 7-step conversion funnel — 6.83% session-to-order","Channels: performance by UTM and device","Products: margin & refund analysis per product","Retention: repeat-purchase cohort analysis","A/B test: +49.9% conversion lift (4.39% vs 2.93%, p<0.001, ≈558 incremental orders)","Deliverable: interactive dashboard with five data-backed recommendations"],
       tags:["SQL","Data Analysis","Funnel Analysis","A/B Testing","Cohort Analysis"], link:"https://github.com/kevinrevaldi/maven-fuzzy-factory-analytics", linkLabel:"View on GitHub" },
+    { id:"crm-sales-pipeline", title:"CRM Sales Pipeline Analytics", category:"Data Analysis · SQL", cats:["data"], year:2026, featured:true,
+      summary:"SQL analysis of 8,800 B2B sales opportunities: 63.2% closed-deal win rate, 51.8-day won cycle, agent/product/sector rankings, and a $3.13M weighted open-pipeline forecast. Top agent generates 2.4× the runner-up's revenue; the GTX Pro line carries 61% of revenue.",
+      bullets:["Metrics: 8,800 opportunities · 63.2% win rate · $3.13M forecast","Sales cycle: 51.8-day won cycle","Rankings: agent, product, and sector performance","Insight: Top agent generates 2.4× the runner-up's revenue; GTX Pro carries 61% of revenue","Forecast: $3.13M weighted open-pipeline forecast"],
+      tags:["SQL","Data Analysis","Sales Pipeline","Forecasting"], link:"https://github.com/kevinrevaldi/crm-sales-pipeline-analytics", linkLabel:"View on GitHub" },
+    { id:"coffee-shop-sales", title:"Coffee Shop Sales — Operations Dashboard", category:"Data Analysis · SQL", cats:["data"], year:2026, featured:true,
+      summary:"Operations analytics on 149,116 transactions across 3 NYC stores: 46% of revenue concentrates in the 07:00–10:00 window (10:00 peak at every store) and monthly revenue grew 104% in six months. Hour-based staffing, bundling and menu recommendations.",
+      bullets:["Metrics: 149,116 transactions · $698,812 revenue · +104% growth","Peak window: 46% of revenue in 07:00–10:00, with a 10:00 peak at every store","Growth: monthly revenue grew 104% in six months","Recommendations: hour-based staffing, bundling and menu recommendations"],
+      tags:["SQL","Data Analysis","Operations Analytics","Dashboard"], link:"https://github.com/kevinrevaldi/coffee-shop-sales-analytics", linkLabel:"View on GitHub" },
     { id:"fraud-detection", title:"Fraud Detection Platform — E-Wallet Transaction Risk Scoring", category:"Machine Learning · MLOps", cats:["ai","data"], year:2026, featured:true,
       summary:"End-to-end fraud-scoring platform built over 538,757 synthetic Indonesian e-wallet transactions (1,223 labeled fraud, 0.23%) across four fraud patterns — account takeover, velocity abuse, mule accounts, and amount anomalies. 17 leakage-safe behavioral features (velocity windows, beneficiary novelty, per-user amount baselines). Under time-based validation, gradient boosting reached PR-AUC 0.905 and 93.9% recall at a cost-optimal threshold (missed fraud weighted 40x a false alarm) — 8x lower operational cost than an unsupervised Isolation Forest baseline. Served via a FastAPI /score endpoint with SHAP explanations and unit tests, including an anti-leakage check. Milestones 1–2 live; streaming scoring, drift monitoring, and delayed-label retraining in progress.",
       bullets:["Dataset: 538,757 synthetic Indonesian e-wallet transactions, 1,223 labeled fraud (0.23%), across four fraud patterns — account takeover, velocity abuse, mule accounts, and amount anomalies","Features: 17 leakage-safe behavioral features (velocity windows, beneficiary novelty, per-user amount baselines)","Model: gradient boosting under time-based validation — PR-AUC 0.905, ROC-AUC 0.968, 93.9% recall at a cost-optimal threshold (missed fraud weighted 40x a false alarm), 8x lower operational cost than an unsupervised Isolation Forest baseline","Serving: FastAPI /score endpoint with SHAP explanations and unit tests, including an anti-leakage check","Status: Milestones 1–2 live; streaming scoring, drift monitoring, and delayed-label retraining in progress"],
